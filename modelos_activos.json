@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.05",
+  "version": "2026.12.18",
   "CADENA_RUTINA": [
     ["groq", "openai/gpt-oss-20b"],
     ["groq", "qwen/qwen3.8-27b"],
@@ -56,5 +56,11 @@
     ["gemini", "gemini-3.6-flash"],
     ["groq", "openai/gpt-oss-120b"],
     ["openrouter", "nvidia/nemotron-3.5-lightning:free"]
+  ],
+  "CADENA_STT": [
+    ["groq", "whisper-large-v3-turbo"],
+    ["groq", "whisper-large-v3"],
+    ["openrouter", "openai/whisper-large-v3-turbo"],
+    ["openrouter", "openai/whisper-large-v3"]
   ]
 }
