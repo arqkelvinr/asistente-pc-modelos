@@ -81,8 +81,8 @@
   ],
   "CADENA_CIENTIFICO": [
     ["gemini", "gemini-3.8-flash"],
-    ["gemini", "gemini-3.6-flash"],
     ["openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"],
+    ["gemini", "gemini-3.6-flash"],
     ["openrouter", "nvidia/nemotron-3.5-super-vl:free"],
     ["groq", "openai/gpt-oss-120b"],
     ["requesty", "nvidia/nemotron-3-ultra-550b-a55b"],
@@ -133,23 +133,23 @@
   ],
   "CADENA_STT": [
     ["cloudflare", "@cf/openai/whisper-large-v3-turbo"],
-    ["cloudflare", "@cf/openai/whisper"],
     ["groq", "whisper-large-v3-turbo"],
     ["groq", "whisper-large-v3"],
+    ["cloudflare", "@cf/openai/whisper"],
     ["cohere", "cohere-transcribe-2.0"],
     ["cohere", "cohere-transcribe-03-2026"],
     ["openrouter", "openai/whisper-large-v3-turbo"],
     ["openrouter", "openai/whisper-large-v3"]
   ],
   "CADENA_VISION": [
-    ["gemini", "gemini-3.8-flash"],
-    ["gemini", "gemini-3.6-flash"],
-    ["gemini", "gemini-3.5-flash-lite"],
     ["openrouter", "nvidia/nemotron-3.5-super-vl:free"],
-    ["openrouter", "google/gemma-4-31b-it:free"],
-    ["openrouter", "google/gemma-4-26b-a4b-it:free"],
     ["requesty", "google/gemma-4-31b-it"],
     ["zai", "glm-4.6v-flash"],
+    ["gemini", "gemini-3.5-flash-lite"],
+    ["openrouter", "google/gemma-4-31b-it:free"],
+    ["gemini", "gemini-3.6-flash"],
+    ["openrouter", "google/gemma-4-26b-a4b-it:free"],
+    ["gemini", "gemini-3.8-flash"],
     ["nvidia", "nvidia/nemotron-3.5-super-vl-120b-a12b"],
     ["cohere", "command-a-vision-07-2025"]
   ]
