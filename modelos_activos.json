@@ -141,7 +141,7 @@
     ["openrouter", "openai/whisper-large-v3-turbo"],
     ["openrouter", "openai/whisper-large-v3"]
   ],
-  "CADENA_VISION": [
+    "CADENA_VISION": [
     ["openrouter", "nvidia/nemotron-3.5-super-vl:free"],
     ["requesty", "google/gemma-4-31b-it"],
     ["zai", "glm-4.6v-flash"],
@@ -152,5 +152,10 @@
     ["gemini", "gemini-3.8-flash"],
     ["nvidia", "nvidia/nemotron-3.5-super-vl-120b-a12b"],
     ["cohere", "command-a-vision-07-2025"]
+  ],
+  "CADENA_IMAGEN": [
+    ["pollinations", "tongyi-mai/z-image-turbo"],
+    ["zai", "cogview-3-flash"],
+    ["cloudflare", "@cf/black-forest-labs/flux-1-schnell"]
   ]
 }
