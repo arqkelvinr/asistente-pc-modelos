@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.26b",
+  "version": "2026.12.26d",
   "CADENA_RUTINA": [
     [
       "groq",
@@ -73,6 +73,10 @@
     ],
     [
       "requesty",
+      "google/gemma-4-31b-it"
+    ],
+    [
+      "requesty",
       "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
     ],
     [
@@ -111,14 +115,6 @@
     ],
     [
       "openrouter",
-      "google/gemma-4-31b-it:free"
-    ],
-    [
-      "requesty",
-      "google/gemma-4-31b-it"
-    ],
-    [
-      "openrouter",
       "z-ai/glm-5.3:free"
     ],
     [
@@ -126,16 +122,24 @@
       "nvidia/nemotron-3.5-super-vl-120b-a12b"
     ],
     [
-      "nvidia",
-      "qwen/qwen4-35b-a3b"
-    ],
-    [
       "requesty",
       "nvidia/nemotron-3-ultra-550b-a55b"
     ],
     [
+      "openrouter",
+      "google/gemma-4-31b-it:free"
+    ],
+    [
+      "nvidia",
+      "qwen/qwen4-35b-a3b"
+    ],
+    [
       "nvidia",
       "moonshotai/kimi-k3.1-pro"
+    ],
+    [
+      "requesty",
+      "google/gemma-4-31b-it"
     ],
     [
       "cloudflare",
@@ -160,12 +164,12 @@
       "z-ai/glm-5.3:free"
     ],
     [
-      "groq",
-      "openai/gpt-oss-120b"
+      "requesty",
+      "google/gemma-4-31b-it"
     ],
     [
-      "openrouter",
-      "nvidia/nemotron-3.5-lightning:free"
+      "groq",
+      "openai/gpt-oss-120b"
     ],
     [
       "requesty",
@@ -176,12 +180,12 @@
       "google/gemma-4-31b-it:free"
     ],
     [
-      "requesty",
-      "google/gemma-4-31b-it"
-    ],
-    [
       "zai",
       "glm-4.7-flash"
+    ],
+    [
+      "openrouter",
+      "nvidia/nemotron-3.5-lightning:free"
     ],
     [
       "nvidia",
@@ -294,6 +298,10 @@
       "z-ai/glm-5.3:free"
     ],
     [
+      "requesty",
+      "google/gemma-4-31b-it"
+    ],
+    [
       "openrouter",
       "nvidia/nemotron-3.5-super-vl:free"
     ],
@@ -304,6 +312,10 @@
     [
       "requesty",
       "nvidia/nemotron-3-ultra-550b-a55b"
+    ],
+    [
+      "openrouter",
+      "google/gemma-4-31b-it:free"
     ],
     [
       "openrouter",
