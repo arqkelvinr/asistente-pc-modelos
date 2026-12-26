@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.24",
+  "version": "2026.12.26",
   "CADENA_RUTINA": [
     [
       "groq",
@@ -35,7 +35,7 @@
     ],
     [
       "nvidia",
-      "openai/gpt-oss-120b"
+      "nvidia/nemotron-3.5-lightning-30b-a3b"
     ],
     [
       "cohere",
@@ -110,6 +110,10 @@
       "nvidia/nemotron-3.5-lightning:free"
     ],
     [
+      "openrouter",
+      "z-ai/glm-5.3:free"
+    ],
+    [
       "requesty",
       "nvidia/nemotron-3-ultra-550b-a55b"
     ],
@@ -118,12 +122,12 @@
       "nvidia/nemotron-3.5-lightning-30b-a3b"
     ],
     [
-      "groq",
-      "qwen/qwen3.8-27b"
-    ],
-    [
       "zai",
       "glm-4.7-flash"
+    ],
+    [
+      "openrouter",
+      "google/gemma-4-31b-it:free"
     ],
     [
       "requesty",
@@ -135,11 +139,11 @@
     ],
     [
       "nvidia",
-      "moonshotai/kimi-k3.1-pro"
+      "qwen/qwen4-35b-a3b"
     ],
     [
       "nvidia",
-      "openai/gpt-oss-120b"
+      "moonshotai/kimi-k3.1-pro"
     ],
     [
       "cloudflare",
@@ -161,7 +165,7 @@
     ],
     [
       "openrouter",
-      "cohere/north-mini-code:free"
+      "z-ai/glm-5.3:free"
     ],
     [
       "groq",
@@ -176,6 +180,10 @@
       "nvidia/nemotron-3-ultra-550b-a55b"
     ],
     [
+      "openrouter",
+      "google/gemma-4-31b-it:free"
+    ],
+    [
       "requesty",
       "google/gemma-4-31b-it"
     ],
@@ -185,11 +193,11 @@
     ],
     [
       "nvidia",
-      "openai/gpt-oss-120b"
+      "nvidia/nemotron-3.5-super-vl-120b-a12b"
     ],
     [
       "nvidia",
-      "z-ai/glm5.1"
+      "qwen/qwen4-35b-a3b"
     ],
     [
       "cohere",
@@ -216,10 +224,6 @@
     [
       "groq",
       "openai/gpt-oss-safeguard-20b"
-    ],
-    [
-      "nvidia",
-      "nvidia/nemotron-3.5-content-safety"
     ]
   ],
   "CADENA_MULTIMEDIA": [
@@ -295,6 +299,10 @@
     ],
     [
       "openrouter",
+      "z-ai/glm-5.3:free"
+    ],
+    [
+      "openrouter",
       "nvidia/nemotron-3.5-super-vl:free"
     ],
     [
@@ -306,16 +314,16 @@
       "nvidia/nemotron-3-ultra-550b-a55b"
     ],
     [
+      "openrouter",
+      "prime-intellect/intellect-4:free"
+    ],
+    [
       "zai",
       "glm-4.7-flash"
     ],
     [
       "nvidia",
-      "openai/gpt-oss-120b"
-    ],
-    [
-      "nvidia",
-      "z-ai/glm5.1"
+      "qwen/qwen4-35b-a3b"
     ],
     [
       "nvidia",
@@ -341,7 +349,7 @@
     ],
     [
       "openrouter",
-      "mistralai/mistral-small-3.1-24b-instruct:free"
+      "google/gemma-4-31b-it:free"
     ],
     [
       "groq",
@@ -361,7 +369,7 @@
     ],
     [
       "nvidia",
-      "meta/llama-3.1-70b-instruct"
+      "qwen/qwen4-35b-a3b"
     ],
     [
       "nvidia",
