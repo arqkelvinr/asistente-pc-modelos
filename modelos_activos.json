@@ -1,5 +1,4 @@
-{
-  "version": "2026.12.26d",
+"version": "2026.12.26e",
   "CADENA_RUTINA": [
     [
       "groq",
@@ -224,10 +223,6 @@
   ],
   "CADENA_MULTIMEDIA": [
     [
-      "openrouter",
-      "nvidia/nemotron-3.5-lightning:free"
-    ],
-    [
       "groq",
       "qwen/qwen3.8-27b"
     ],
@@ -244,16 +239,20 @@
       "google/gemma-4-31b-it"
     ],
     [
+      "zai",
+      "glm-4.7-flash"
+    ],
+    [
+      "openrouter",
+      "nvidia/nemotron-3.5-lightning:free"
+    ],
+    [
       "requesty",
       "nvidia/nemotron-3.5-lightning-30b-a3b"
     ],
     [
       "zai",
       "glm-4.6v-flash"
-    ],
-    [
-      "zai",
-      "glm-4.7-flash"
     ],
     [
       "nvidia",
